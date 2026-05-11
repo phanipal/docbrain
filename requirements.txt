@@ -20,10 +20,10 @@ torchaudio==2.7.0+cu128
 langchain-text-splitters==0.3.2
 openai==1.55.0
 requests==2.32.3
-fastapi==0.115.5
+fastapi==0.136.1
 PyJWT==2.10.1
 bcrypt==4.2.1
-uvicorn[standard]==0.32.1
+uvicorn[standard]==0.46.0
 python-multipart==0.0.17
 rq==2.0.0
 redis==5.2.0
