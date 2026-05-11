@@ -7,16 +7,16 @@ pdfplumber==0.11.4
 PyPDF2==3.0.1
 pytesseract==0.3.13
 python-doctr[torch]==0.10.0
-sentence-transformers==3.3.1
+sentence-transformers==5.4.1
 scikit-learn==1.5.2
 joblib==1.4.2
-spacy==3.8.2
+spacy==3.8.14
 python-dateutil==2.9.0
 chromadb==0.5.23
 --extra-index-url https://download.pytorch.org/whl/cu128
-torch==2.7.0+cu128
-torchvision==0.22.0+cu128
-torchaudio==2.7.0+cu128
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+torchaudio==2.11.0+cu128
 langchain-text-splitters==0.3.2
 openai==1.55.0
 requests==2.32.3
