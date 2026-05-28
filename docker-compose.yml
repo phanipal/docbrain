@@ -1,0 +1,43 @@
+services:
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+
+  api:
+    build: .
+    command: uvicorn src.api:app --host 0.0.0.0 --port 8000
+    ports:
+      - "8000:8000"
+    environment:
+      REDIS_URL: redis://redis:6379/0
+    volumes:
+      - app_data:/data
+    depends_on:
+      - redis
+
+  worker:
+    build: .
+    command: rq worker docbrain --url redis://redis:6379/0
+    environment:
+      REDIS_URL: redis://redis:6379/0
+    volumes:
+      - app_data:/data
+    depends_on:
+      - redis
+
+  dashboard:
+    build: .
+    command: streamlit run dashboard/app.py --server.address 0.0.0.0 --server.port 8501
+    ports:
+      - "8501:8501"
+    environment:
+      DOCBRAIN_API_URL: http://api:8000
+    depends_on:
+      - api
+
+volumes:
+  redis_data:
+  app_data:

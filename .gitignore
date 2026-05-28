@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Project — generated data
+data/sample_docs/contracts/
+data/sample_docs/invoices_scanned/
+data/sample_docs/memos/
+data/sample_docs/reports/
+data/processed/
+data/uploads/
+data/users.db
+data/eval/
+chroma_db/
+chroma_db_*/
+
+# Models (large, regeneratable)
+models/*.joblib
+models/*.pkl
+models/*.bin
+
+# Test fixtures (regenerated on first run)
+tests/fixtures/
+
+# Secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+
+# Cached HF/torch downloads (massive, never commit)
+.cache/
+
+# Build/scaffolding artifacts
+*.zip
+
+# Local meta/working docs (not part of the published repo)
+project-docs/
+/test.py
